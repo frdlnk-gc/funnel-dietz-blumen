@@ -1,0 +1,126 @@
+{
+ "firma": "Dietz blumen & events",
+ "firma_genitiv": "von Dietz blumen & events",
+ "stelle": "Florist (m/w/d)",
+ "ort": "Ratingen (40885) oder Düsseldorf (40474)",
+ "plz": "40885",
+ "branche": "gartencenter",
+ "arbeitsbereich": "Floristik",
+ "stelle_id": 1541,
+ "farbe_primary": "#3C3934",
+ "farbe_secondary": "#96BB51",
+ "region_badge": "Ratingen (40885) oder Düsseldorf (40474)",
+ "benefit_top": "Viel kreativer Freiraum für deine eigene Handschrift",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Viel kreativer Freiraum und die Möglichkeit, deine eigene Handschrift einzubringen",
+  "Auf Wunsch spannende Einblicke in die nationale und internationale Eventbranche",
+  "Interne Karrierechancen",
+  "Flache Hierarchien und ein freundliches Arbeitsklima",
+  "Langfristige Perspektive in einem traditionsreichen Familienunternehmen",
+  "Abwechslungsreicher Arbeitsplatz mit hochwertigen Blumen, Pflanzen und besonderen Dekorationsartikeln"
+ ],
+ "aufgaben": [
+  "Du fertigst individuelle Blumensträuße und florale Werkstücke",
+  "Du gestaltest Hochzeits- und Trauerfloristik",
+  "Du entwickelst saisonale Floristik- und Dekorationskonzepte und verwirklichst eigene Ideen",
+  "Du gestaltest die Innen- und Außenbereiche unseres Blumenfachgeschäfts",
+  "Du berätst unsere Kunden persönlich und fachkundig",
+  "Du gestaltest das Sortiment mit und entdeckst neue Trends",
+  "Auf Wunsch: Einkauf von Blumen, Pflanzen und Dekoartikeln, Verantwortung bis zur Filialleitung",
+  "Bei Interesse: außergewöhnliche Events im In- und Ausland mitgestalten"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung als Florist (m/w/d) oder eine vergleichbare Ausbildung und Leidenschaft für Blumen, Pflanzen und kreatives Handwerk. Du bringst Kreativität, Eigeninitiative, Teamgeist und Freude am persönlichen Kundenkontakt mit. Erfahrung im Einkauf oder in der Mitarbeiterführung ist willkommen, aber kein Muss. Start ab 01.01.2027.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Ausbildung Florist/in",
+   "icon": "💐",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung in Einkauf oder Führung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Vergleichbare Ausbildung",
+   "icon": "🌷",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung in Einkauf oder Führung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1949",
+    "label": "gegründet"
+   }
+  ],
+  "text": "Dietz blumen & events ist ein modernes Familienunternehmen, das Tradition mit neuen Ideen verbindet. Zu den Blumenfachgeschäften in Ratingen und Düsseldorf kommen außergewöhnliche Eventdekorationen im In- und Ausland. Geschätzt werden Eigeninitiative, ein offener Austausch und Menschen, die mit Begeisterung bei der Sache sind."
+ },
+ "kunde_tab": "163 Dietz Blumen und Events",
+ "quelle": "https://dietz-blumen.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-allium.jpg",
+ "bilder": [
+  "img/portal/lp-01-team-dietz.jpg",
+  "img/portal/lp-02-strauss.jpg",
+  "img/portal/lp-03-tischdeko.jpg",
+  "img/portal/lp-04-team-event.jpg",
+  "img/portal/lp-05-allium.jpg",
+  "img/portal/lp-06-levkojen.jpg"
+ ],
+ "meta_geo": [
+  "Kullbeeksweg 9a, 40885 Ratingen",
+  "Niederrheinstraße 81, 40474 Düsseldorf"
+ ]
+}
